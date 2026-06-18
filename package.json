@@ -1,0 +1,23 @@
+{
+  "name": "offer-lanka-monorepo",
+  "version": "1.0.0",
+  "private": true,
+  "workspaces": [
+    "apps/admin",
+    "apps/mobile",
+    "packages/*",
+    "functions"
+  ],
+  "scripts": {
+    "dev:admin": "npm run dev --workspace=apps/admin",
+    "dev:mobile": "npm run start --workspace=apps/mobile",
+    "dev:api": "cd services/offer-match-api && python -m uvicorn main:app --reload",
+    "install:all": "npm install",
+    "web": "node dev.mjs"
+  },
+  "engines": { "node": ">=18 <=20" },
+  "dependencies": {
+    "@expo/metro-runtime": "^55.0.11",
+    "@swc/helpers": "^0.5.0"
+  }
+}

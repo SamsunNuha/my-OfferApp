@@ -1,0 +1,323 @@
+MASTER PROMPT
+
+Build a modern mobile application called "OfferHub Sri Lanka" using React Native, Firebase, and clean Material Design UI.
+
+The app is a real-time offer discovery platform similar to D4D Sri Lanka but more advanced.
+
+Main Goal
+
+Help users discover every available offer, discount, promotion, flash sale, cashback deal, coupon, and online shopping deal in Sri Lanka from supermarkets, banks, restaurants, e-commerce stores, fashion shops, electronics stores, hotels, and service providers.
+
+Users should receive instant notifications when new offers become available.
+
+The design must be extremely simple, modern, and easy for first-time users.
+
+USER TYPES
+1. Normal Users
+
+Can:
+
+Browse offers
+Search offers
+Save favorites
+Receive notifications
+Buy products
+Pay online
+Redeem coupons
+Follow brands
+Earn loyalty points
+2. Business Owners
+
+Can:
+
+Register company
+Upload offers
+Upload products
+Create flash sales
+Send promotions
+View analytics
+Manage inventory
+Receive payments
+3. Admin
+
+Can:
+
+Approve offers
+Approve businesses
+Manage users
+Send global notifications
+Moderate content
+View platform analytics
+HOME SCREEN
+
+Show:
+
+Hero Banner Slider
+Today's Best Deals
+Flash Sales
+Featured Stores
+Categories
+
+Grid Cards:
+
+Supermarkets
+Restaurants
+Fashion
+Electronics
+Mobile Phones
+Hotels
+Travel
+Banks
+Credit Card Offers
+Health
+Beauty
+Education
+Services
+Trending Offers
+
+Real-time list.
+
+Nearby Offers
+
+GPS based.
+
+Recommended For You
+
+AI personalized recommendations.
+
+OFFER DETAILS PAGE
+
+Display:
+
+Offer Image
+Store Name
+Discount Percentage
+Original Price
+Offer Price
+Valid Until
+Terms & Conditions
+Location
+Store Rating
+Redeem Button
+Share Button
+Save Button
+PRODUCT MARKETPLACE
+
+Users can buy products directly.
+
+Features:
+
+Product Catalog
+Product Images
+Variants
+Cart
+Wishlist
+Reviews
+Ratings
+Order Tracking
+PAYMENT SYSTEM
+
+Support:
+
+Visa
+Mastercard
+LankaQR
+Genie
+FriMi
+Dialog Finance
+Koko
+MintPay
+Cash On Delivery
+
+Order flow:
+
+Browse → Cart → Checkout → Payment → Confirmation
+
+REAL-TIME NOTIFICATIONS
+
+Using Firebase Cloud Messaging.
+
+Notify users when:
+
+New offer published
+Offer expiring soon
+Flash sale starts
+Favorite store posts offer
+Price drops
+
+Allow notification preferences.
+
+SEARCH SYSTEM
+
+Advanced search with filters:
+
+Category
+Brand
+Location
+Discount %
+Price
+Rating
+Expiry Date
+
+Include voice search.
+
+MAP FEATURE
+
+Google Maps Integration.
+
+Show:
+
+Nearby deals
+Store locations
+Directions
+USER PROFILE
+
+Include:
+
+Personal Profile
+Saved Offers
+Orders
+Reward Points
+Coupons
+Notification Settings
+Payment Methods
+LOYALTY SYSTEM
+
+Reward users for:
+
+Purchases
+Referrals
+Reviews
+Daily App Usage
+
+Points can be redeemed for discounts.
+
+AI RECOMMENDATION ENGINE
+
+Recommend offers based on:
+
+User interests
+Search history
+Purchase history
+Location
+Favorite categories
+BUSINESS DASHBOARD
+
+Business users can:
+
+Add Offers
+Add Products
+Edit Inventory
+View Sales
+View Offer Performance
+Push Notifications
+ADMIN PANEL
+
+Features:
+
+User Management
+Business Verification
+Offer Approval
+Revenue Analytics
+Banner Management
+Category Management
+CMS Management
+FIREBASE BACKEND
+
+Use:
+
+Firebase Authentication
+Email
+Google
+Apple
+Phone OTP
+Cloud Firestore
+
+Collections:
+
+users
+businesses
+offers
+products
+orders
+payments
+notifications
+reviews
+favorites
+categories
+banners
+coupons
+rewardPoints
+
+Firebase Storage
+
+Store:
+
+Images
+Logos
+Product Photos
+Firebase Functions
+
+For:
+
+Notifications
+Payments
+Analytics
+Scheduled Tasks
+UI/UX REQUIREMENTS
+
+Create a premium UI similar to:
+
+Modern e-commerce apps
+Food delivery apps
+Banking apps
+
+Requirements:
+
+Dark Mode
+Light Mode
+Smooth Animations
+Bottom Navigation
+Pull To Refresh
+Skeleton Loading
+Offline Support
+MONETIZATION
+
+Platform revenue from:
+
+Featured Offers
+Sponsored Listings
+Business Subscription Plans
+Commission On Sales
+Advertisements
+SECURITY
+
+Implement:
+
+Firebase Security Rules
+Role Based Access Control
+Secure Payments
+Encrypted User Data
+Fraud Detection
+OUTPUT
+
+Generate:
+
+Complete React Native Project Structure
+Firebase Architecture
+Firestore Collections
+Navigation Structure
+Screen Designs
+API Services
+State Management using Redux Toolkit
+Notification System
+Authentication Flow
+Marketplace Flow
+Business Dashboard Flow
+Admin Dashboard Flow
+Production Ready Code Architecture
+Scalable Architecture for 1 Million+ Users
+
+Design must be optimized for Sri Lanka users, low internet connections, and easy one-handed usage.
+
+A recommendation: don't build it as "just an offers app." Build it as a Deals + Marketplace + Loyalty + Payments + Merchant Platform. That creates a much stronger business than a D4D clone and gives users a reason to open the app every day. and admin and users login in same signin port user first register then sign in admin directly sign in and view admin page details all in one localhost server port adress
